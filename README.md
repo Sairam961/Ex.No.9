@@ -66,7 +66,7 @@ By using detailed and well-crafted prompts, text-to-video generation models can 
 
 #### 1. Original Reference Video
  
-https://github.com/user-attachments/assets/6c148fa7-3d0b-4dc7-893a-4a9e1e60c2db
+<img width="551" height="309" alt="Drone Flight Along a Sunset Coastline" src="https://github.com/user-attachments/assets/b7db9a75-fdde-4780-b4c6-2290924adc61" />
 
 <br>
 
