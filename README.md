@@ -24,12 +24,13 @@ To demonstrate the ability of text-to-video generation tools to reproduce an exi
 3. **Refine the Prompt with More Detail:** Add specific details such as colors, mood, speed of movement, and time of day. For example: *"Ocean waves gently crashing onto dark coastal rocks during golden sunset with warm orange reflections on the water."*
 4. **Identify Style and Camera Motion:** Include the visual style and camera behavior in the prompt so the video stays smooth and coherent. For example: *"Cinematic realistic slow-motion drone footage moving smoothly over dark coastal rocks as ocean waves crash during sunset."*
 5. **Adjust and Fine-tune:** Refine the prompt further by adding specific details about textures, atmosphere, and lighting consistency to prevent flickering or sudden scene changes.
-6. **Generate the Video:** Use the crafted prompt to generate the video in a text-to-video model (such as Google Veo, OpenAI Sora, Runway Gen-3, or Pika).
+6. **Generate the Video:** Use the crafted prompt to generate the video in a text-to-video model (such as PixVerse,Google Veo, OpenAI Sora, Runway Gen-3, or Pika).
 7. **Compare the Generated Video with the Original:** Watch both videos side by side to check how closely the generated video matches the original in motion, colors, composition, and style. Note any differences and refine the prompt if needed.
 
 ---
 
 ## Tools/LLMs for Video Generation:
+* **PixVerse (Primary Tool Used):** An AI video generation platform that creates high-definition clips from text prompts or reference images, offering built-in camera motion controls, aspect ratio settings, and smooth frame continuity.
 * **Google Veo:** A text-to-video generation model capable of producing high-definition, realistic video clips with smooth camera motion and consistent lighting.
 * **OpenAI Sora:** A text-to-video model that generates coherent, detailed scenes with complex subject motion and natural physics.
 * **Runway Gen-3 Alpha:** A popular AI video generation tool known for fine-grained control over camera angles, lighting, and cinematic styles.
