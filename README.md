@@ -66,7 +66,11 @@ By using detailed and well-crafted prompts, text-to-video generation models can 
 
 #### 1. Original Reference Video
  
-<img width="551" height="309" alt="Drone Flight Along a Sunset Coastline" src="https://github.com/user-attachments/assets/b7db9a75-fdde-4780-b4c6-2290924adc61" />
+ 
+
+https://github.com/user-attachments/assets/4505fd4b-7407-4aa4-a0de-a0c3cb110a25
+
+
 
 <br>
 
@@ -91,9 +95,11 @@ By using detailed and well-crafted prompts, text-to-video generation models can 
   "A realistic cinematic aerial drone video moving slowly forward over a rugged coastline at golden-hour sunset. Dark wet rocks line the shore as ocean waves roll in smoothly and crash into white seafoam. The water reflects the warm golden-orange and pastel pink evening sky, shot in smooth slow motion with steady camera movement, natural lighting, and high detail."
 
 #### 4. Final AI-Generated Video
-<!-- Attach or drag-and-drop generated_video_1.mp4 here in GitHub -->
+ 
 
-[Attach Final Generated Video 1 (`generated_video_1.mp4`) Here]
+https://github.com/user-attachments/assets/ea6e05d0-83aa-4640-95bd-acdedb289068
+
+
 
 <br>
 
@@ -107,9 +113,11 @@ By using detailed and well-crafted prompts, text-to-video generation models can 
 ### Video 2: Rainy Night City Street with Car Lights
 
 #### 1. Original Reference Video
-<!-- Attach or drag-and-drop original_video_2.mp4 here in GitHub -->
+ 
 
-[Attach Original Reference Video 2 (`original_video_2.mp4`) Here]
+https://github.com/user-attachments/assets/659d8519-2842-41fc-b1aa-e66b4b108a63
+
+
 
 <br>
 
@@ -134,9 +142,11 @@ By using detailed and well-crafted prompts, text-to-video generation models can 
   "A realistic cinematic eye-level video moving smoothly forward down a rainy city street at night. Steady raindrops fall through the air as cars drive slowly ahead, their red tail lights and warm amber streetlights reflecting clearly on the wet, glossy asphalt road. Pedestrians with umbrellas walk along the sidewalks past softly glowing shop windows, with smooth continuous motion, natural night lighting, and shallow depth of field."
 
 #### 4. Final AI-Generated Video
-<!-- Attach or drag-and-drop generated_video_2.mp4 here in GitHub -->
 
-[Attach Final Generated Video 2 (`generated_video_2.mp4`) Here]
+
+https://github.com/user-attachments/assets/3b86a118-6805-4622-9e97-b367be962242
+
+
 
 <br>
 
