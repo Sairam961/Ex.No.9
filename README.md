@@ -38,7 +38,8 @@ To demonstrate the ability of text-to-video generation tools to reproduce an exi
    - Use the crafted prompt in a text-to-video generation tool such as:  
      - **DALL·E** (by OpenAI)  
      - **Stable Diffusion**  
-     - **MidJourney**  
+     - **MidJourney**
+     - **PixVerse**
 
 7. **Compare with the Original Video**  
    - Assess how closely the generated video matches in terms of:  
@@ -50,7 +51,7 @@ To demonstrate the ability of text-to-video generation tools to reproduce an exi
 ---
 
 ## Tools / Models Used  
-
+- **PixVerse (Primary Tool Used):** An AI video generation platform that creates high-definition clips from text prompts or reference images, offering built-in camera motion controls, aspect ratio settings, and smooth frame continuity.
 - **DALL·E** – Text-to-video/image generation tool by OpenAI.  
 - **Stable Diffusion** – Open-source text-to-image/video model with customization.  
 - **MidJourney** – AI tool for creative and artistic generations.  
