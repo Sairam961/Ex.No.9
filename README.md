@@ -65,9 +65,10 @@ By using detailed and well-crafted prompts, text-to-video generation models can 
 ### Video 1: Sunset Ocean Waves Crashing on a Rocky Coast
 
 #### 1. Original Reference Video
-<!-- Attach or drag-and-drop original_video_1.mp4 here in GitHub -->
-
-[Attach Original Reference Video 1 (`original_video_1.mp4`) Here]
+<video width="640" height="360" controls>
+  <source src="gemini_generated_video_12a3ea20.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
 <br>
 
