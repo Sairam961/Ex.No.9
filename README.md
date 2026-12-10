@@ -70,6 +70,8 @@ By using detailed and well-crafted prompts, text-to-video generation models can 
  
 
 https://github.com/user-attachments/assets/4505fd4b-7407-4aa4-a0de-a0c3cb110a25
+
+
 View in github
 
 
@@ -99,6 +101,8 @@ View in github
  
 
 https://github.com/user-attachments/assets/ea6e05d0-83aa-4640-95bd-acdedb289068
+
+
 View in github
 
 
@@ -118,6 +122,8 @@ View in github
  
 
 https://github.com/user-attachments/assets/659d8519-2842-41fc-b1aa-e66b4b108a63
+
+
 View in github
 
 
@@ -148,6 +154,8 @@ View in github
 
 
 https://github.com/user-attachments/assets/3b86a118-6805-4622-9e97-b367be962242
+
+
 View in github
 
 
